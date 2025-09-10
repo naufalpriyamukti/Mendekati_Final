@@ -162,4 +162,6 @@ export const reportAPI = {
   downloadRevenue: () => api.get('/api/reports/revenue', { responseType: 'blob' }),
 };
 
+// Export the api instance both as named and default export
+export { api };
 export default api;
