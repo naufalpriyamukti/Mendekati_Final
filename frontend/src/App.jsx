@@ -64,9 +64,6 @@ export default function App() {
                       <Route path="/login" element={<Login />} />
                       <Route path="/register" element={<Register />} />
                       
-                      {/* Admin Auth routes */}
-                      <Route path="/admin/login" element={<AdminLogin />} />
-                      <Route path="/admin/register" element={<AdminRegister />} />
 
                       {/* Protected routes */}
                       <Route

@@ -5,7 +5,6 @@ require('dotenv').config();
 // Import database and routes
 const { testConnection } = require('./src/config/database');
 const authRoutes = require('./src/routes/auth');
-const adminAuthRoutes = require('./src/routes/adminAuth');
 const productRoutes = require('./src/routes/products');
 const itemRoutes = require('./src/routes/items');
 const orderRoutes = require('./src/routes/orders');
@@ -24,7 +23,6 @@ app.use('/uploads', express.static('uploads'));
 
 // API Routes
 app.use('/api/auth', authRoutes);
-app.use('/api/admin/auth', adminAuthRoutes);
 app.use('/api/products', productRoutes);
 app.use('/api/items', itemRoutes);
 app.use('/api/orders', orderRoutes);

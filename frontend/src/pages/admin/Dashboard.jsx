@@ -20,7 +20,7 @@ export default function Dashboard() {
   const fetchDashboardData = async () => {
     try {
       setLoading(true);
-      const response = await api.get('/admin/dashboard/stats');
+      const response = await api.get('/orders/admin/dashboard-stats');
       setStats(response.data.data);
     } catch (error) {
       console.error('Error fetching dashboard data:', error);
