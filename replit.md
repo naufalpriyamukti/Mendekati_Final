@@ -17,7 +17,7 @@ DFN Store is a comprehensive full-stack web application for game top-up services
 - **Framework**: Node.js with Express.js
 - **Architecture**: Clean Architecture principles
 - **API Style**: RESTful API
-- **Database**: PostgreSQL (adapted from MySQL specification due to Replit limitations)
+- **Database**: MySQL (external database as per user requirement)
 - **Authentication**: JWT with bcrypt password hashing
 - **File Upload**: multer for image handling
 - **PDF Generation**: pdfkit for reports
@@ -64,9 +64,9 @@ DFN Store is a comprehensive full-stack web application for game top-up services
 ## Current Status
 - ✅ Project structure setup complete
 - ✅ Frontend React app with Tailwind CSS configured
-- ✅ Backend Express server running with MySQL configuration
+- ✅ Backend Express server configured for MySQL (external connection)
 - ✅ Development workflows configured and running
-- ✅ Database schema MySQL ready (awaiting local connection)
+- ✅ Database schema MySQL ready (connects to user's local MySQL)
 - ✅ Authentication system implemented
 - ✅ Separate admin authentication system implemented with enhanced security
 - ✅ API endpoints configured (both user and admin)
@@ -83,7 +83,7 @@ DFN Store is a comprehensive full-stack web application for game top-up services
   - Clear routing separation: /admin/login and /admin/register
 - Fixed payment verification system with direct Midtrans status checking
 - Improved Payment.jsx component with better status verification after successful payments
-- Migrated from PostgreSQL to MySQL configuration (September 8, 2025)
+- Configured for MySQL database as per user specification (September 8, 2025)
 - Fixed login redirection: admin users go to Dashboard, regular users go to Home
 - Completed project structure with all required files and folders
 - Configured Vite for Replit proxy compatibility
