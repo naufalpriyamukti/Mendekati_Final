@@ -17,6 +17,10 @@ import Payment from "./pages/user/Payment";
 import Transactions from "./pages/user/Transactions";
 import Profile from "./pages/user/Profile";
 
+// Auth pages
+import Login from "./pages/auth/Login";
+import Register from "./pages/auth/Register";
+
 // Admin pages
 import Dashboard from "./pages/admin/Dashboard";
 import Products from "./pages/admin/Products";

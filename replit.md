@@ -73,7 +73,10 @@ DFN Store is a comprehensive full-stack web application for game top-up services
 - ✅ Frontend pages complete (including admin login/register pages)
 - ✅ Login redirection logic fixed (admin → dashboard, user → home)
 - ✅ Payment verification system with Midtrans status checking
+- ✅ Admin pages created (Dashboard, Products, Items, Orders) with proper routing
+- ✅ Authentication system unified for both users and admins via Login.jsx/Register.jsx
 - 🚧 Payment integration pending (requires Midtrans keys for full functionality)
+- 🚧 Database connection pending (awaiting user's local MySQL setup)
 
 ## Recent Changes
 - Created separate admin authentication system (September 9, 2025)
