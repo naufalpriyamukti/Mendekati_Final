@@ -4,6 +4,7 @@ require('dotenv').config();
 
 // Import database and routes
 const { testConnection } = require('./src/config/database');
+const { pool } = require('./src/config/database');
 const authRoutes = require('./src/routes/auth');
 const productRoutes = require('./src/routes/products');
 const itemRoutes = require('./src/routes/items');
