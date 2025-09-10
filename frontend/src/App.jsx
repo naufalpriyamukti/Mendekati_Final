@@ -10,12 +10,6 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-// Auth pages
-import Login from "./pages/auth/Login";
-import Register from "./pages/auth/Register";
-import AdminLogin from "./pages/auth/AdminLogin";
-import AdminRegister from "./pages/auth/AdminRegister";
-
 // User pages
 import Home from "./pages/user/Home";
 import ProductDetail from "./pages/user/ProductDetail";
