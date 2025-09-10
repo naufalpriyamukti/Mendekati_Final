@@ -221,15 +221,29 @@ class OrderService {
   }
 
   static async getDashboardStats() {
-    const totalRevenue = await Order.getTotalRevenue();
-    const totalOrders = await Order.count();
-    const revenueByMonth = await Order.getRevenueByMonth();
+    try {
+      // Get stats from database
+      const totalRevenue = await Order.getTotalRevenue();
+      const totalOrders = await Order.count();
+      const totalUsers = await User.count();
+      const recentOrders = await Order.getRecent(10);
 
-    return {
-      totalRevenue,
-      totalOrders,
-      revenueByMonth
-    };
+      return {
+        totalUsers,
+        totalTransactions: totalOrders,
+        totalRevenue: totalRevenue || 0,
+        recentOrders: recentOrders || []
+      };
+    } catch (error) {
+      console.error('Error getting dashboard stats:', error);
+      // Return default values if database is not connected
+      return {
+        totalUsers: 0,
+        totalTransactions: 0,
+        totalRevenue: 0,
+        recentOrders: []
+      };
+    }
   }
 }
 

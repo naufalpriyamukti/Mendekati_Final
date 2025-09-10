@@ -157,6 +157,23 @@ class Order {
     const [result] = await pool.execute(query);
     return result;
   }
+
+  static async getRecent(limit = 10) {
+    const query = `
+      SELECT o.*, p.name as product_name, u.username
+      FROM orders o
+      LEFT JOIN products p ON o.product_id = p.id
+      LEFT JOIN users u ON o.user_id = u.id
+      ORDER BY o.created_at DESC
+      LIMIT ?
+    `;
+    const [result] = await pool.execute(query, [limit]);
+    return result.map(order => ({
+      ...order,
+      user: { username: order.username },
+      product: { name: order.product_name }
+    }));
+  }
 }
 
 module.exports = Order;
